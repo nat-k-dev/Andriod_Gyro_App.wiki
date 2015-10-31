@@ -6,7 +6,7 @@ The package format (36 bytes) :
 
 * 0 byte - package length (type is int),
 * 1-2 bytes [size is 2 bytes] - sensor id (short, 0x1A9 for gyroscope's data, 0x1AA for accelerometer's data), 
-* 3-10 bytes [8 bytes] - timeStamp in nanosecond (Long), generally it is a uptime (from 1970 or from your Android OS creation, accordingly to stackoverflow and other post it depends on your mobile phone),
+* 3-10 bytes [8 bytes] - timeStamp in nanosecond (Long), generally it is an uptime (is from 1970 or from your Android OS creation date/time, accordingly to stackoverflow and other post it depends on your mobile phone),
 * 11-18 bytes [8 bytes] - x - coordinate of gyroscope or accelerometer (Double), 
 * 19-26 bytes [8 bytes] - y - coordinate of gyroscope or accelerometer (Double),
 * 27-34 bytes [8 bytes] - z - coordinate of gyroscope or accelerometer (Double),
